@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-26T16:30:00Z",
+  "updated": "2026-11-29T06:30:00Z",
   "items": [
+    {
+      "date": "2026-11-26",
+      "cat": "foreign",
+      "issuer": "Government of Eritrea",
+      "role": "Yemane Gebremeskel, Minister of Information",
+      "logo": "",
+      "initials": "ER",
+      "title": "Eritrea tells UN officials Ethiopia is preparing a war for sea access",
+      "quote": "That Ethiopia is set to launch a massive war of aggression against Eritrea is not a matter for debate or speculation.",
+      "points": [
+        "Said Ethiopia wants sovereign access to the sea and a Red Sea naval force, in remarks to UN officials in Asmara. Ethiopia did not immediately respond in the report.",
+        "Cited an Ethiopian deputy chief of staff as saying a Tigray offensive aimed to occupy the port of Assab. This claim was not independently verified.",
+        "Urged the international community to put pressure on Ethiopia to drop what he called reckless policies."
+      ],
+      "url": "https://www.dawan.africa/news/eritrea-tells-un-ethiopia-planning-massive-war-for-sea-access-urges-pressure"
+    },
     {
       "date": "2026-11-26",
       "cat": "fed",
