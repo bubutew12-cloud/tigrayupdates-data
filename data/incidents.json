@@ -1,6 +1,18 @@
 {
-  "updated": "2026-11-30T16:30:00Z",
+  "updated": "2026-12-04T18:30:00Z",
   "items": [
+    {
+      "date": "2026-11-29",
+      "place": "Bahir Dar airport",
+      "at": [
+        11.6,
+        37.383
+      ],
+      "title": "Fano group claims drone strike on Bahir Dar airport",
+      "text": "The Amhara Fano National Movement claimed a drone strike destroyed a Su-27 jet and a drone at the airport. Critical Threats said Addis Standard cited an airport guard who reported an explosion that damaged a Su-27. The army has not confirmed the full claim.",
+      "source": "Critical Threats",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+    },
     {
       "date": "2026-11-29",
       "place": "Irob district",
