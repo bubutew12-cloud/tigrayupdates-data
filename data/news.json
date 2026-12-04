@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-04T02:30:00Z",
+  "updated": "2026-12-04T07:30:00Z",
   "items": [
+    {
+      "date": "2026-12-03",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Ethiopia's PM Abiy Ahmed to become president amid constitutional overhaul",
+      "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul"
+    },
     {
       "date": "2026-12-03",
       "outlet": "allAfrica (Addis Standard)",
