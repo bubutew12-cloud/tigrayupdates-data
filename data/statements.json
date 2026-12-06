@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-05T05:30:00Z",
+  "updated": "2026-12-06T18:30:00Z",
   "items": [
+    {
+      "date": "2026-12-05",
+      "cat": "tigray",
+      "issuer": "Government of the Regional State of Tigray",
+      "role": "Office of the President",
+      "logo": "",
+      "initials": "TG",
+      "title": "Tigray government rejects Ethiopia's constitutional amendment",
+      "quote": "adopted without Tigray's knowledge or participation",
+      "points": [
+        "Said the amended constitution has no force for Tigray and invoked a regional veto under Article 105(1)(a).",
+        "Accused the federal government of moving to remove self-determination and multinational federalism.",
+        "Alleged war crimes, crimes against humanity and genocide against Tigray. These claims were not independently verified."
+      ],
+      "url": "https://africa.dailynewsegypt.com/tigray-government-statement-constitution/"
+    },
     {
       "date": "2026-12-04",
       "cat": "fed",
