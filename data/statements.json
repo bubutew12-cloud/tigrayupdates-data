@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-06T18:30:00Z",
+  "updated": "2026-12-07T18:30:00Z",
   "items": [
+    {
+      "date": "2026-12-07",
+      "cat": "tigray",
+      "issuer": "TPLF / Tigray Media Corporation",
+      "role": "Tigrayan forces' claims as reported by Anadolu Agency",
+      "logo": "",
+      "initials": "TPLF",
+      "title": "Tigrayan side claims 19 federal soldiers killed and 42 drones downed",
+      "points": [
+        "Said its forces ambushed federal troops in military vehicles in central Tigray, killing 19 and wounding 25.",
+        "Said it shot down 42 drones over five days in Irob district near the Eritrean border.",
+        "Said on Saturday that it had killed 1,021 government soldiers in eastern and central Tigray. Anadolu said none of these claims could be independently verified, and the federal government had not yet commented."
+      ],
+      "url": "https://www.anews.com.tr/world/2026/12/07/tigray-forces-claim-killing-19-ethiopian-soldiers-downing-42-drones-amid-renewed-fighting"
+    },
     {
       "date": "2026-12-05",
       "cat": "tigray",
