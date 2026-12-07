@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T12:30:00Z",
+  "updated": "2026-12-07T15:30:00Z",
   "items": [
+    {
+      "date": "2026-12-05",
+      "outlet": "allAfrica (The Conversation)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia's New Constitution Puts Abiy Ahmed in the Presidency, but Its Quieter Changes May Matter More",
+      "url": "https://allafrica.com/stories/202612070078.html",
+      "kind": "Analysis"
+    },
     {
       "date": "2026-12-05",
       "outlet": "Ethiopia Observer",
@@ -162,6 +171,14 @@
       "color": "#1b5e20",
       "title": "ENDF Uncovers Anti-Vehicle Bombs Hidden by Illegal TPLF Group in Mekelle",
       "url": "https://www.fanamc.com/english/endf-uncovers-anti-vehicle-bomb-hidden-by-illegal-tplf-group-in-mekelle/"
+    },
+    {
+      "date": "2026-12-01",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia's Regional Councils Approve Constitutional Amendment Initiative By Dialogue Commission, With Tigray Absent",
+      "url": "https://allafrica.com/stories/202612010441.html"
     },
     {
       "date": "2026-12-01",
