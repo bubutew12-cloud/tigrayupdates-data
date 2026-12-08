@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:25:00Z",
+  "updated": "2026-12-08T15:30:00Z",
   "items": [
     {
       "date": "2026-12-08",
@@ -24,6 +24,14 @@
       "color": "#7a1f1f",
       "title": "Tigray forces claim killing 19 Ethiopian soldiers, downing 42 drones amid renewed fighting",
       "url": "https://www.anews.com.tr/world/2026/12/07/tigray-forces-claim-killing-19-ethiopian-soldiers-downing-42-drones-amid-renewed-fighting"
+    },
+    {
+      "date": "2026-12-07",
+      "outlet": "The Rio Times",
+      "logo": "riotimesonline.com",
+      "color": "#1f4e79",
+      "title": "Abiy's Ethiopia Reforms Take Effect",
+      "url": "https://riotimesonline.com/abiy-new-ethiopia-constitution-takes-effect"
     },
     {
       "date": "2026-12-05",
@@ -163,6 +171,14 @@
       "color": "#7a3b00",
       "title": "Ethiopia Overhauls 1995 Constitution - Secession Clause Reportedly Dropped",
       "url": "https://allafrica.com/stories/202612040102.html"
+    },
+    {
+      "date": "2026-12-03",
+      "outlet": "BBC (via MyJoyOnline)",
+      "logo": "bbc.com",
+      "color": "#bb1919",
+      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+      "url": "https://www.myjoyonline.com/ethiopia-backs-plans-for-prime-minister-abiy-to-become-president/"
     },
     {
       "date": "2026-12-02",
