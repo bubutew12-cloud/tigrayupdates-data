@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-07T18:30:00Z",
+  "updated": "2026-12-09T20:30:00Z",
   "items": [
+    {
+      "date": "2026-12-09",
+      "cat": "tigray",
+      "issuer": "Ethiopian Peoples' Forces Alliance for Survival",
+      "role": "Seven-group alliance including the TPLF, OLA and Amhara Fano National Movement",
+      "logo": "",
+      "initials": "AFS",
+      "title": "Armed opposition alliance rejects Ethiopia's constitutional amendment",
+      "quote": "under the guise of a 'Constitutional Amendment'",
+      "points": [
+        "Said the revised constitution, ratified on 3 December, is illegitimate and lacks public consent and participation.",
+        "Accused the ruling Prosperity Party of using the amendment to entrench its power while conflicts continue.",
+        "Called for the removal of the government and a transitional phase followed by inclusive constitutional talks."
+      ],
+      "url": "https://allafrica.com/stories/202612090093.html"
+    },
     {
       "date": "2026-12-07",
       "cat": "tigray",
