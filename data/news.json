@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T20:30:00Z",
+  "updated": "2026-12-09T21:30:00Z",
   "items": [
+    {
+      "date": "2026-12-09",
+      "outlet": "Africa Briefing",
+      "logo": "africabriefing.com",
+      "color": "#1f4e5f",
+      "title": "Ethiopia opposition rejects executive presidency",
+      "url": "https://africabriefing.com/ethiopia-opposition-rejects-executive-presidency/"
+    },
     {
       "date": "2026-12-08",
       "outlet": "allAfrica (Addis Standard)",
@@ -28,20 +36,28 @@
       "kind": "Analysis"
     },
     {
-      "date": "2026-12-07",
-      "outlet": "allAfrica (Addis Standard)",
-      "logo": "allafrica.com",
-      "color": "#7a3b00",
-      "title": "Ethiopia: Drought, Crop Failures and Renewed Fighting Deepen Tigray's Food Crisis",
-      "url": "https://allafrica.com/stories/202612080057.html"
-    },
-    {
       "date": "2026-12-08",
       "outlet": "The Rio Times",
       "logo": "riotimesonline.com",
       "color": "#1f4e79",
       "title": "Tigray Officials Warn of Severe Hunger",
       "url": "https://www.riotimesonline.com/tigray-drought-hunger-irob-officials-warn/"
+    },
+    {
+      "date": "2026-12-08",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Prosperity Party Celebrates 'Multinational Unity' in Jimma Days After Its Constitutional Overhaul Deepens Divisions, Uncertainty. What Next?",
+      "url": "https://allafrica.com/stories/202612090094.html"
+    },
+    {
+      "date": "2026-12-07",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Drought, Crop Failures and Renewed Fighting Deepen Tigray's Food Crisis",
+      "url": "https://allafrica.com/stories/202612080057.html"
     },
     {
       "date": "2026-12-07",
