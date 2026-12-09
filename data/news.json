@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T02:30:00Z",
+  "updated": "2026-12-09T16:30:00Z",
   "items": [
+    {
+      "date": "2026-12-08",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Abiy Ahmed Decrees Advent of Independent Tigray",
+      "url": "https://allafrica.com/stories/202612090086.html",
+      "kind": "Opinion"
+    },
     {
       "date": "2026-12-08",
       "outlet": "Critical Threats",
