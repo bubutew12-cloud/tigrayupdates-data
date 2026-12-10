@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-09T21:30:00Z",
+  "updated": "2026-12-10T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-09",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Conflict and Insecurity Deepen Humanitarian Crisis Facing Displaced Communities in Ethiopia's Amhara Region, UNHCR Says",
+      "url": "https://allafrica.com/stories/202612100047.html"
+    },
     {
       "date": "2026-12-09",
       "outlet": "Africa Briefing",
@@ -8,6 +16,14 @@
       "color": "#1f4e5f",
       "title": "Ethiopia opposition rejects executive presidency",
       "url": "https://africabriefing.com/ethiopia-opposition-rejects-executive-presidency/"
+    },
+    {
+      "date": "2026-12-08",
+      "outlet": "allAfrica (The Conversation)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Tigray's War Drove Families Into Caves and Forests - How They Lived Off Nature",
+      "url": "https://allafrica.com/stories/202612090041.html"
     },
     {
       "date": "2026-12-08",
