@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T16:30:00Z",
+  "updated": "2026-12-11T18:30:00Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia's Tigray",
+      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray"
+    },
     {
       "date": "2026-12-11",
       "outlet": "Reuters",

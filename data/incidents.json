@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:30:00Z",
+  "updated": "2026-12-11T18:30:00Z",
   "items": [
     {
       "date": "2026-11-29",
@@ -374,6 +374,18 @@
       "url": "https://allafrica.com/stories/202610060026.html"
     },
     {
+      "date": "2026-09-29",
+      "place": "Maychew",
+      "at": [
+        12.783,
+        39.533
+      ],
+      "title": "Shelling of residential areas in Maychew, HRW says",
+      "text": "Human Rights Watch said Ethiopian forces shelled residential areas on September 28 and 29. A doctor told HRW the hospital received 21 civilian casualties, six of them dead.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray"
+    },
+    {
       "date": "2026-09-28",
       "place": "Alamata",
       "at": [
@@ -408,6 +420,18 @@
       "text": "A drone struck the building of Tigray's public television station in Mekelle, taking it off air. No casualties were reported at the time.",
       "source": "France 24",
       "url": "https://www.france24.com/en/live-news/20260927-tigray-tv-station-hit-by-drone-rebels-advance-in-north-ethiopia"
+    },
+    {
+      "date": "2026-09-26",
+      "place": "Alamata",
+      "at": [
+        12.417,
+        39.55
+      ],
+      "title": "Artillery strike hits Alamata market, HRW says",
+      "text": "Human Rights Watch said an artillery strike hit the market around noon on September 26, killing at least eight people. It said at least 44 civilians died in Alamata over two days of shelling. Residents said no TPLF forces were nearby.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray"
     },
     {
       "date": "2026-09-24",
