@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-09T20:30:00Z",
+  "updated": "2026-12-11T06:30:00Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "cat": "rights",
+      "issuer": "Human Rights Watch",
+      "role": "Laetitia Bader, Deputy Africa Director",
+      "logo": "hrw.org",
+      "initials": "HRW",
+      "title": "HRW says shelling of Alamata and Maichew killed civilians and must be investigated",
+      "points": [
+        "Said Ethiopian military and allied forces unlawfully shelled Alamata and Maichew in late September, killing or wounding at least 62 civilians. Residents and medical staff gave the figures; they are not independently verified.",
+        "Said the attacks should be investigated as possible war crimes. Also said TPLF forces may have put civilians at risk by deploying in populated areas and using schools as bases.",
+        "Called for an independent investigation by the UN Human Rights Council. Said neither side responded to its findings."
+      ],
+      "url": "https://www.hrw.org/news/2026/12/11/ethiopia-unlawful-shelling-kills-civilians-in-southern-tigray"
+    },
     {
       "date": "2026-12-09",
       "cat": "tigray",
