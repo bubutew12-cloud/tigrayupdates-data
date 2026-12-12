@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-11T18:30:00Z",
+  "updated": "2026-12-12T10:30:00Z",
   "items": [
+    {
+      "date": "2026-12-07",
+      "place": "Irob district",
+      "at": [
+        14.533,
+        39.633
+      ],
+      "title": "Drone strike reported on Tigrayan truck in Dewhan, Irob district",
+      "text": "ACLED reported that an Ethiopian army drone hit a Tigrayan forces truck in Dewhan town. ACLED said the extent of damage is unknown. It also reported continued clashes between the two sides in Irob district that day.",
+      "source": "ACLED",
+      "url": "https://acleddata.com/ethiopia-alerts-archive"
+    },
+    {
+      "date": "2026-12-05",
+      "place": "Irob district",
+      "at": [
+        14.533,
+        39.633
+      ],
+      "title": "Drone strike reported in Dewhan, Irob district",
+      "text": "ACLED reported an Ethiopian army drone strike on the Masanu Dega area of Dewhan town. It said an unspecified number of people were injured and that Tigrayan troops were reportedly in the town.",
+      "source": "ACLED",
+      "url": "https://acleddata.com/ethiopia-alerts-archive"
+    },
     {
       "date": "2026-11-29",
       "place": "Bahir Dar airport",
