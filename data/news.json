@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T03:25:00Z",
+  "updated": "2026-12-12T05:25:00Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "outlet": "France 24",
+      "logo": "france24.com",
+      "color": "#0b6aa8",
+      "title": "HRW urges probe into alleged war crimes in Tigray",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261211-hrw-urges-probe-into-alleged-war-crimes-in-tigray"
+    },
     {
       "date": "2026-12-11",
       "outlet": "Arab News",
