@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-12T18:20:00Z",
+  "updated": "2026-12-13T01:25:00Z",
   "items": [
+    {
+      "date": "2026-12-12",
+      "outlet": "Borkena",
+      "logo": "borkena.com",
+      "color": "#1f4e79",
+      "title": "Human Rights Watch Calls for War Crimes Probe into Heavy-Weapon Attacks in Tigray Towns",
+      "url": "https://borkena.com/ethiopia-human-rights-watch-calls-for-war-crimes-probe-into-heavy-weapon-attacks-in-tigray/"
+    },
     {
       "date": "2026-12-12",
       "outlet": "The Defense Post",
@@ -8,6 +16,15 @@
       "color": "#7a1f1f",
       "title": "Ethiopian Army Shelling Killed Dozens of Civilians in Tigray: Human Rights Watch",
       "url": "https://thedefensepost.com/2026/12/12/ethiopian-army-shelling-killed-dozens-of-civilians-in-tigray-human-rights-watch/"
+    },
+    {
+      "date": "2026-12-11",
+      "outlet": "Borkena",
+      "logo": "borkena.com",
+      "color": "#1f4e79",
+      "title": "A Constitution Amended in Wartime",
+      "url": "https://borkena.com/ethiopia-a-constitution-amended-in-wartime/",
+      "kind": "Opinion"
     },
     {
       "date": "2026-12-11",
