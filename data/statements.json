@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T10:30:00Z",
+  "updated": "2026-12-14T16:30:00Z",
   "items": [
+    {
+      "date": "2026-12-12",
+      "cat": "intl",
+      "issuer": "European Union",
+      "role": "EEAS Spokesperson",
+      "logo": "eeas.europa.eu",
+      "initials": "EU",
+      "title": "EU urges Ethiopia and Eritrea to de-escalate on Algiers Agreement anniversary",
+      "quote": "the EU reaffirms its full support for the Algiers Agreement and the border as established by the EEBC.",
+      "points": [
+        "Marked 26 years since the Algiers Agreement and noted heightened tensions between Ethiopia and Eritrea.",
+        "Urged both countries to respect each other's sovereignty and territorial integrity, avoid inflammatory rhetoric and take concrete steps to de-escalate.",
+        "Said differences should be resolved only by peaceful and diplomatic means, and offered to support dialogue."
+      ],
+      "url": "https://www.eeas.europa.eu/eeas/ethiopiaeritrea-statement-spokesperson-26th-anniversary-algiers-agreement_en"
+    },
     {
       "date": "2026-12-11",
       "cat": "rights",
