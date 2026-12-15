@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-14T16:30:00Z",
+  "updated": "2026-12-15T09:30:00Z",
   "items": [
+    {
+      "date": "2026-12-12",
+      "cat": "foreign",
+      "issuer": "United States Department of State",
+      "role": "Spokesperson Tommy Pigott",
+      "logo": "state.gov",
+      "initials": "US",
+      "title": "US urges Ethiopia and Eritrea to implement the Algiers Agreement",
+      "points": [
+        "Marked the 26th anniversary of the 2000 Algiers Agreement and called on both countries to fully implement it, including border demarcation.",
+        "Reminded both sides to refrain from the threat or use of force against each other.",
+        "Called for full implementation of the Eritrea-Ethiopia Boundary Commission's decisions, as reported by Capital Ethiopia."
+      ],
+      "url": "https://capitalethiopia.com/2026/12/12/u-s-urges-ethiopia-and-eritrea-to-implement-algiers-agreement-amid-rising-tensions/"
+    },
     {
       "date": "2026-12-12",
       "cat": "intl",
