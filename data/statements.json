@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-15T09:30:00Z",
+  "updated": "2026-12-16T19:30:00Z",
   "items": [
+    {
+      "date": "2026-12-13",
+      "cat": "foreign",
+      "issuer": "Government of Eritrea",
+      "role": "Yemane G. Meskel, Minister of Information",
+      "logo": "",
+      "initials": "ER",
+      "title": "Eritrea welcomes US and EU Algiers Agreement statements and faults Ethiopia",
+      "points": [
+        "Welcomed the US and EU statements on the 26th anniversary of the 2000 Algiers Agreement, in a post on X.",
+        "Said Eritrea has fully accepted the decisions of the Eritrea-Ethiopia Boundary Commission.",
+        "Accused Ethiopia of \"irredentist ambitions\" and \"blatant acts of aggression\", and said Ethiopia's actions warrant deterrent measures. Ethiopia had not issued an official response, according to BBC Tigrinya."
+      ],
+      "url": "https://africa.dailynewsegypt.com/eritrea-algiers-agreement-statement/"
+    },
     {
       "date": "2026-12-12",
       "cat": "foreign",
