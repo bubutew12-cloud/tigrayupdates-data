@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T04:25:00Z",
+  "updated": "2026-12-16T13:30:00Z",
   "items": [
     {
       "date": "2026-12-15",
@@ -19,12 +19,12 @@
       "url": "https://borkena.com/ethiopia-u-s-ambassador-ervin-j-massinga-travels-to-tigray/"
     },
     {
-      "date": "2026-12-12",
-      "outlet": "Capital Ethiopia",
-      "logo": "capitalethiopia.com",
+      "date": "2026-12-15",
+      "outlet": "Ethiopia Observer",
+      "logo": "ethiopiaobserver.com",
       "color": "#1f4e79",
-      "title": "U.S. urges Ethiopia and Eritrea to implement Algiers agreement amid rising tensions",
-      "url": "https://capitalethiopia.com/2026/12/12/u-s-urges-ethiopia-and-eritrea-to-implement-algiers-agreement-amid-rising-tensions/"
+      "title": "Drone strike on health center in North Wollo kills six, wounds seven",
+      "url": "https://www.ethiopiaobserver.com/2026/12/15/drone-strike-on-health-center-in-north-wollo-kills-six-wounds-seven/"
     },
     {
       "date": "2026-12-14",
@@ -59,12 +59,12 @@
       "url": "https://channelafrica.co.za/channelafrica/news/ethiopian-forces-accused-of-attacks-that-killed-dozens-of-civilians-in-tigray"
     },
     {
-      "date": "2026-12-11",
-      "outlet": "allAfrica (Addis Standard)",
-      "logo": "allafrica.com",
-      "color": "#7a3b00",
-      "title": "Ethiopia: Fitch Warns Renewed Ethiopia Conflict Threatens Regional Stability, Creditor Relations As It Rates Proposed $880 Million Bond",
-      "url": "https://allafrica.com/stories/202612110300.html"
+      "date": "2026-12-12",
+      "outlet": "Capital Ethiopia",
+      "logo": "capitalethiopia.com",
+      "color": "#1f4e79",
+      "title": "U.S. urges Ethiopia and Eritrea to implement Algiers agreement amid rising tensions",
+      "url": "https://capitalethiopia.com/2026/12/12/u-s-urges-ethiopia-and-eritrea-to-implement-algiers-agreement-amid-rising-tensions/"
     },
     {
       "date": "2026-12-12",
@@ -81,6 +81,22 @@
       "color": "#7a1f1f",
       "title": "Ethiopian Army Shelling Killed Dozens of Civilians in Tigray: Human Rights Watch",
       "url": "https://thedefensepost.com/2026/12/12/ethiopian-army-shelling-killed-dozens-of-civilians-in-tigray-human-rights-watch/"
+    },
+    {
+      "date": "2026-12-12",
+      "outlet": "Ethiopia Observer",
+      "logo": "ethiopiaobserver.com",
+      "color": "#1f4e79",
+      "title": "Failed rains force families to survive on wild roots in southern Tigray",
+      "url": "https://www.ethiopiaobserver.com/2026/12/12/failed-rains-force-families-to-survive-on-wild-roots-in-southern-tigray/"
+    },
+    {
+      "date": "2026-12-11",
+      "outlet": "allAfrica (Addis Standard)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Fitch Warns Renewed Ethiopia Conflict Threatens Regional Stability, Creditor Relations As It Rates Proposed $880 Million Bond",
+      "url": "https://allafrica.com/stories/202612110300.html"
     },
     {
       "date": "2026-12-11",
@@ -141,14 +157,6 @@
       "url": "https://eyeradio.org/ethiopia-destroys-weapons-surrendered-by-former-tplf-affiliated-combatants"
     },
     {
-      "date": "2026-12-09",
-      "outlet": "Ethiopian News Agency",
-      "logo": "ena.et",
-      "color": "#1b5e20",
-      "title": "National Rehabilitation Commission Says DDR Process Gains Momentum in Tigray Region",
-      "url": "https://www.ena.et/web/eng/w/eng_10060296"
-    },
-    {
       "date": "2026-12-10",
       "outlet": "Anadolu Agency",
       "logo": "aa.com.tr",
@@ -163,6 +171,14 @@
       "color": "#0b6aa8",
       "title": "Fighting shows no sign of subsiding in Ethiopia's Tigray and Amhara regions",
       "url": "https://www.france24.com/en/video/20261210-fighting-shows-no-sign-of-subsiding-in-ethiopia-s-tigray-and-amhara-regions"
+    },
+    {
+      "date": "2026-12-09",
+      "outlet": "Ethiopian News Agency",
+      "logo": "ena.et",
+      "color": "#1b5e20",
+      "title": "National Rehabilitation Commission Says DDR Process Gains Momentum in Tigray Region",
+      "url": "https://www.ena.et/web/eng/w/eng_10060296"
     },
     {
       "date": "2026-12-09",
