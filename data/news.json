@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-16T14:30:00Z",
+  "updated": "2026-12-16T15:30:00Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "outlet": "Ethiopia Observer",
+      "logo": "ethiopiaobserver.com",
+      "color": "#1f4e79",
+      "title": "Five Ethiopian journalists face terrorism charges amid crackdown on media, CPJ reports",
+      "url": "https://www.ethiopiaobserver.com/2026/12/16/five-ethiopian-journalists-face-terrorism-charges-amid-crackdown-on-media-cpj-reports/"
+    },
     {
       "date": "2026-12-15",
       "outlet": "Critical Threats",
@@ -25,6 +33,14 @@
       "color": "#1f4e79",
       "title": "Drone strike on health center in North Wollo kills six, wounds seven",
       "url": "https://www.ethiopiaobserver.com/2026/12/15/drone-strike-on-health-center-in-north-wollo-kills-six-wounds-seven/"
+    },
+    {
+      "date": "2026-12-14",
+      "outlet": "Borkena",
+      "logo": "borkena.com",
+      "color": "#1f4e79",
+      "title": "Ethiopia Ranks Eighth Among High Conflict Risk Countries in 2026 ACLED Index",
+      "url": "https://borkena.com/ethiopia-ranks-eighth-among-high-conflict-risk-countries-in-2026-acled-index/"
     },
     {
       "date": "2026-12-14",
