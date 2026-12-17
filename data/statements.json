@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T04:25:00Z",
+  "updated": "2026-12-17T05:30:00Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "cat": "rights",
+      "issuer": "Human Rights Watch",
+      "role": "Belkis Wille, Associate Crisis and Conflict Director",
+      "logo": "hrw.org",
+      "initials": "HRW",
+      "title": "HRW says apparent government drone strike on grain truck in Rama killed 14 civilians",
+      "quote": "warrant a thorough and impartial investigation",
+      "points": [
+        "Said an apparent Ethiopian government drone strike on 30 October hit people recovering grain from a truck in Rama, northern Tigray, killing 14 civilians and wounding at least 18. The figures come from HRW's research and are not independently verified.",
+        "Said an earlier drone strike on the same truck the night before caused no injuries, and that the attack should be investigated as a possible war crime.",
+        "Said it asked Ethiopia's Ministry of Defense for information on 14 December and received no response."
+      ],
+      "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+    },
     {
       "date": "2026-12-15",
       "cat": "rights",
