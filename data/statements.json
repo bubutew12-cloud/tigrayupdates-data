@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T02:30:00Z",
+  "updated": "2026-12-17T04:25:00Z",
   "items": [
+    {
+      "date": "2026-12-15",
+      "cat": "rights",
+      "issuer": "International Rescue Committee",
+      "role": "2027 Emergency Watchlist",
+      "logo": "rescue.org",
+      "initials": "IRC",
+      "title": "IRC ranks Ethiopia third on its 2027 watchlist of crises likely to worsen",
+      "quote": "one of the world's deadliest operating environments for humanitarian workers",
+      "points": [
+        "Said Ethiopia ranks third of 10 countries most at risk of a worsening humanitarian crisis in 2027, after Sudan and Yemen.",
+        "Said the 2022 Pretoria Agreement has collapsed, the TPLF has joined an alliance of armed opposition groups, and fighting has spread to Amhara and Afar. Also warned of tensions with Eritrea.",
+        "Said about 750,000 people remain displaced in Tigray and drought is expected to hurt 2027 harvests."
+      ],
+      "url": "https://allafrica.com/stories/202612160317.html"
+    },
     {
       "date": "2026-12-15",
       "cat": "foreign",
