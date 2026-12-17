@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T19:30:00Z",
+  "updated": "2026-12-17T02:30:00Z",
   "items": [
+    {
+      "date": "2026-12-15",
+      "cat": "foreign",
+      "issuer": "United States",
+      "role": "U.S. Embassy Addis Ababa, announcing Ambassador Ervin J. Massinga's visit to Tigray",
+      "logo": "state.gov",
+      "initials": "US",
+      "title": "US embassy says ambassador's Tigray trip will press for dialogue and civilian protection",
+      "quote": "essential to preventing renewed conflict and displacement",
+      "points": [
+        "Said Ambassador Massinga will meet caretaker administration officials, political parties, civil society, faith leaders and humanitarian groups.",
+        "Said inclusive dialogue, civilian protection and religious freedom are needed to prevent renewed conflict.",
+        "Described US humanitarian and health aid to the region as \"targeted and temporary\" and tied it to conditions for displaced people to return safely."
+      ],
+      "url": "https://africa.dailynewsegypt.com/us-ambassador-tigray-visit"
+    },
     {
       "date": "2026-12-13",
       "cat": "foreign",
