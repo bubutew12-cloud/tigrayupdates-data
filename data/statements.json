@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T05:30:00Z",
+  "updated": "2026-12-17T19:25:00Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "cat": "tigray",
+      "issuer": "TPLF-led Tigray regional administration",
+      "role": "Statement reported by Addis Standard",
+      "logo": "",
+      "initials": "TPLF",
+      "title": "Tigray administration asks African Union to reconsider backing Ethiopia's constitutional amendments",
+      "quote": "The constitutional requirements for their adoption have not been satisfied",
+      "points": [
+        "Said the amendments ratified on 3 December broke the 1995 Constitution because Tigray did not take part or consent.",
+        "Asked African Union Commission Chairperson Mahmoud Ali Youssouf to reconsider his endorsement of the amendments.",
+        "Said the National Dialogue was not held in Tigray and cited the Pretoria Agreement's provision for political dialogue."
+      ],
+      "url": "https://allafrica.com/stories/202612170584.html"
+    },
     {
       "date": "2026-12-17",
       "cat": "rights",
