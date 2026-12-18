@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17T19:25:00Z",
+  "updated": "2026-12-18T03:30:00Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "cat": "foreign",
+      "issuer": "G7, European Union and Sweden",
+      "role": "Joint statement",
+      "logo": "",
+      "initials": "G7",
+      "title": "G7, EU and Sweden voice concern over build-up on Ethiopia-Sudan border",
+      "quote": "deep concern at reports of a build-up of fighters, military equipment and weaponry along the Ethiopia-Sudan border",
+      "points": [
+        "Said they were concerned by reports of fighters, equipment and weapons gathering along the border, and urged maximum restraint and no provocations on either side.",
+        "Sudan's government accuses Ethiopia of backing the Rapid Support Forces. Ethiopia accuses Sudan of backing Ethiopian armed groups. Each side denies the other's claims, according to Reuters.",
+        "Reuters said Sudan's foreign ministry reported RSF forces gathering in Ethiopia opposite Gedaref State. Neither government nor the RSF had commented, and the build-up is not independently confirmed."
+      ],
+      "url": "https://www.arabnews.com/world/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-3016740"
+    },
     {
       "date": "2026-12-16",
       "cat": "tigray",
