@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-12T10:30:00Z",
+  "updated": "2026-12-19T01:30:00Z",
   "items": [
+    {
+      "date": "2026-12-11",
+      "place": "Mersa",
+      "at": [
+        11.667,
+        39.658
+      ],
+      "title": "Fano and army clashes reported around Mersa on the A2 highway",
+      "text": "Critical Threats reported clashes between Amhara Fano National Movement fighters and the army around Mersa from 9 to 11 December. Pro-Fano accounts claimed heavy army losses; these claims were not verified.",
+      "source": "Critical Threats",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review"
+    },
     {
       "date": "2026-12-07",
       "place": "Irob district",
