@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-20T15:30:00Z",
+  "updated": "2026-12-20T17:30:00Z",
   "items": [
+    {
+      "date": "2026-12-20",
+      "outlet": "DNE Africa",
+      "logo": "africa.dailynewsegypt.com",
+      "color": "#7a1f1f",
+      "title": "Sudan: Gedaref drone attack hits army position at Qalabat",
+      "url": "https://africa.dailynewsegypt.com/sudan-gedaref-drone-attack-qalabat"
+    },
     {
       "date": "2026-12-19",
       "outlet": "The Reporter Ethiopia",
@@ -16,6 +24,14 @@
       "color": "#1b5e20",
       "title": "Ethiopia: Tigray Caretaker Administration Making Progress in Development, Good Governance - Tdp Chair",
       "url": "https://allafrica.com/stories/202612180406.html"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "Horn Review",
+      "logo": "hornreview.org",
+      "color": "#1f4d4a",
+      "title": "Ethiopia to Engage RSF-led Tasis on Captured Ethnic Tigrayan Fighters",
+      "url": "https://hornreview.org/2026/12/17/ethiopia-to-engage-rsf-led-tasis-on-captured-tigrayan-fighters/"
     },
     {
       "date": "2026-12-17",

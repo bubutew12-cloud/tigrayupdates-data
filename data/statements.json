@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-18T03:30:00Z",
+  "updated": "2026-12-20T17:30:00Z",
   "items": [
+    {
+      "date": "2026-12-16",
+      "cat": "fed",
+      "issuer": "Ethiopian National Intelligence and Security Service",
+      "role": "Director General Redwan Hussein",
+      "logo": "",
+      "initials": "NISS",
+      "title": "Ethiopian intelligence chief says Ethiopia will talk to Tasis over captured Tigrayan fighters",
+      "quote": "acting as a foreign proxy to undermine Ethiopia's national security without remorse",
+      "points": [
+        "Said, as reported by Horn Review, that Ethiopia will seek talks with the RSF-led Sudan Founding Alliance (Tasis) over custody of Tigrayan fighters it says were captured in Sudan.",
+        "Accused Sudan's army authorities in Port Sudan of arming Tigrayan fighters on Egypt's instructions. Sudan and Egypt have rejected similar accusations in the past.",
+        "The report says Tasis-affiliated groups claimed the capture of the fighters in Blue Nile state; this was not independently verified."
+      ],
+      "url": "https://hornreview.org/2026/12/17/ethiopia-to-engage-rsf-led-tasis-on-captured-tigrayan-fighters/"
+    },
     {
       "date": "2026-12-16",
       "cat": "foreign",
