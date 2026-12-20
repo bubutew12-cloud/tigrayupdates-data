@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:30:00Z",
+  "updated": "2026-12-20T15:30:00Z",
   "items": [
     {
       "date": "2026-12-19",
@@ -128,6 +128,15 @@
       "color": "#1f4e79",
       "title": "Five Ethiopian journalists face terrorism charges amid crackdown on media, CPJ reports",
       "url": "https://www.ethiopiaobserver.com/2026/12/16/five-ethiopian-journalists-face-terrorism-charges-amid-crackdown-on-media-cpj-reports/"
+    },
+    {
+      "date": "2026-12-15",
+      "outlet": "Critical Threats",
+      "logo": "criticalthreats.org",
+      "color": "#1f3a5f",
+      "title": "Ethiopia War Security Review, December 15, 2026",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review",
+      "kind": "Analysis"
     },
     {
       "date": "2026-12-15",
