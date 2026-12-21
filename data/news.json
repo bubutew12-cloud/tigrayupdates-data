@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:30:00Z",
+  "updated": "2026-12-21T03:30:00Z",
   "items": [
     {
       "date": "2026-12-20",
@@ -19,11 +19,27 @@
     },
     {
       "date": "2026-12-18",
+      "outlet": "Martin Plaut",
+      "logo": "martinplaut.com",
+      "color": "#3d4a5c",
+      "title": "Nightmare for the Horn",
+      "url": "https://martinplaut.com/2026/12/18/nightmare-for-the-horn/"
+    },
+    {
+      "date": "2026-12-18",
       "outlet": "Ethiopian News Agency",
       "logo": "ena.et",
       "color": "#1b5e20",
       "title": "Ethiopia: Tigray Caretaker Administration Making Progress in Development, Good Governance - Tdp Chair",
       "url": "https://allafrica.com/stories/202612180406.html"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "Martin Plaut",
+      "logo": "martinplaut.com",
+      "color": "#3d4a5c",
+      "title": "EEPA Situation Report, Horn of Africa, No. 789, 17 December 2026",
+      "url": "https://martinplaut.com/2026/12/17/eepa-situation-report-horn-of-africa-no-789-17-december-2026/"
     },
     {
       "date": "2026-12-17",
