@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-22T14:30:00Z",
+  "updated": "2026-12-22T17:30:00Z",
   "items": [
+    {
+      "date": "2026-12-21",
+      "cat": "tigray",
+      "issuer": "TPLF",
+      "role": "Party statement",
+      "logo": "",
+      "initials": "TP",
+      "title": "TPLF warns drought could become famine in Tigray",
+      "quote": "The people of Tigray cannot afford another humanitarian catastrophe",
+      "points": [
+        "Said drought is showing alarming signs of developing into famine in Tigray.",
+        "Called on the UN, aid groups and donors to set up independent, internationally monitored aid channels.",
+        "Accused the federal government of restricting access and of a siege and economic embargo. These are the TPLF's claims.",
+        "A local official and Tigrai TV reported seven hunger deaths in Atsbi district, per Addis Standard. This is not independently verified."
+      ],
+      "url": "https://allafrica.com/stories/202612220505.html"
+    },
     {
       "date": "2026-12-17",
       "cat": "foreign",
