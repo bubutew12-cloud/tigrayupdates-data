@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20T17:30:00Z",
+  "updated": "2026-12-22T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-17",
+      "cat": "foreign",
+      "issuer": "United States",
+      "role": "U.S. Embassy Addis Ababa, on Ambassador Ervin J. Massinga's visit to Tigray",
+      "logo": "state.gov",
+      "initials": "US",
+      "title": "US ambassador ends three-day Tigray visit, urges safe return of displaced people",
+      "quote": "an intense desire for a return to normalcy, an open and democratic election",
+      "points": [
+        "Said Ambassador Massinga visited Shire, Adigrat, Negash and Mekelle from December 15 to 17 and toured displacement camps.",
+        "Urged authorities to create safe conditions for displaced people to return voluntarily.",
+        "Said talks in Mekelle with the caretaker administration, opposition and civil society covered inclusive dialogue, civilian protection, restoring services and preparing for credible elections."
+      ],
+      "url": "https://borkena.com/ethiopia-u-s-ambassador-ervin-j-massinga-concludes-multi-day-visit-to-tigray/"
+    },
     {
       "date": "2026-12-16",
       "cat": "fed",
