@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:30:00Z",
+  "updated": "2026-12-22T19:30:00Z",
   "items": [
     {
       "date": "2026-12-21",
@@ -17,6 +17,22 @@
         "A local official and Tigrai TV reported seven hunger deaths in Atsbi district, per Addis Standard. This is not independently verified."
       ],
       "url": "https://allafrica.com/stories/202612220505.html"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "foreign",
+      "issuer": "US Senate Foreign Relations Committee",
+      "role": "Senators Jim Risch and Chris Coons",
+      "logo": "foreign.senate.gov",
+      "initials": "US",
+      "title": "US senators voice concern over military build-up on Ethiopia-Sudan border",
+      "quote": "We are deeply concerned about the military buildup on the border of Ethiopia and Sudan.",
+      "points": [
+        "Said they are deeply concerned about the military build-up on the Ethiopia-Sudan border.",
+        "Warned that military escalation in eastern Sudan would add to the suffering of civilians.",
+        "Urged all parties to pursue a political and diplomatic settlement."
+      ],
+      "url": "https://www.foreign.senate.gov/press/rep/release/risch-coons-statement-on-military-escalation-in-ethiopia-sudan"
     },
     {
       "date": "2026-12-17",
