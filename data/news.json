@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:30:00Z",
+  "updated": "2026-12-23T15:30:00Z",
   "items": [
     {
       "date": "2026-12-22",
@@ -16,6 +16,14 @@
       "color": "#7a3b00",
       "title": "Ethiopia: News - TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action",
       "url": "https://allafrica.com/stories/202612220505.html"
+    },
+    {
+      "date": "2026-12-21",
+      "outlet": "The National",
+      "logo": "thenationalnews.com",
+      "color": "#1f3a5f",
+      "title": "UN warns of Sudan war drawing in neighbouring countries as fighting intensifies",
+      "url": "https://www.thenationalnews.com/news/2026/12/21/un-warns-of-sudan-war-drawing-in-neighbouring-countries-as-fighting-intensifies/"
     },
     {
       "date": "2026-12-20",
@@ -136,6 +144,14 @@
       "color": "#7a1f1f",
       "title": "Human Rights Watch Says Apparent Ethiopian Drone Strike Killed 14 in Tigray",
       "url": "https://thedefensepost.com/2026/12/17/apparent-ethiopian-drone-strike/"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "Borkena",
+      "logo": "borkena.com",
+      "color": "#1f4e79",
+      "title": "HRW Calls for War Crimes Probe into Drone Strike That Killed 14 Civilians in Tigray’s Rama Town",
+      "url": "https://borkena.com/ethiopia-hrw-calls-for-war-crimes-probe-into-drone-strike-that-killed-14-civilians-in-tigrays-rama-town/"
     },
     {
       "date": "2026-12-16",
