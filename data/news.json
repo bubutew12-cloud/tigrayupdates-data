@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-22T20:30:00Z",
+  "updated": "2026-12-23T00:30:00Z",
   "items": [
+    {
+      "date": "2026-12-22",
+      "outlet": "Critical Threats",
+      "logo": "criticalthreats.org",
+      "color": "#1f3a5f",
+      "title": "Ethiopia War Security Review, December 22, 2026",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026"
+    },
     {
       "date": "2026-12-22",
       "outlet": "allAfrica (Addis Standard)",
@@ -106,6 +114,30 @@
       "url": "https://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/"
     },
     {
+      "date": "2026-12-17",
+      "outlet": "Afreeque",
+      "logo": "afreeque.com",
+      "color": "#1f4e5f",
+      "title": "Tigray caretaker administration reorganises public institutions",
+      "url": "https://afreeque.com/en/news/tigray-caretaker-administration-reorganises-public-institutions"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "DNE Africa",
+      "logo": "africa.dailynewsegypt.com",
+      "color": "#7a1f1f",
+      "title": "Ethiopian drone strike killed 14 civilians in Tigray, HRW says",
+      "url": "https://africa.dailynewsegypt.com/rama-drone-strike-hrw/"
+    },
+    {
+      "date": "2026-12-17",
+      "outlet": "The Defense Post",
+      "logo": "thedefensepost.com",
+      "color": "#7a1f1f",
+      "title": "Human Rights Watch Says Apparent Ethiopian Drone Strike Killed 14 in Tigray",
+      "url": "https://thedefensepost.com/2026/12/17/apparent-ethiopian-drone-strike/"
+    },
+    {
       "date": "2026-12-16",
       "outlet": "Addis Standard",
       "logo": "addisstandard.com",
@@ -144,30 +176,6 @@
       "color": "#0b4a2e",
       "title": "G7 countries concerned by reported military build-up along Sudan-Ethiopia border",
       "url": "https://www.arabnews.com/world/g7-countries-concerned-by-reported-military-build-up-along-sudan-ethiopia-border-3016740"
-    },
-    {
-      "date": "2026-12-17",
-      "outlet": "Afreeque",
-      "logo": "afreeque.com",
-      "color": "#1f4e5f",
-      "title": "Tigray caretaker administration reorganises public institutions",
-      "url": "https://afreeque.com/en/news/tigray-caretaker-administration-reorganises-public-institutions"
-    },
-    {
-      "date": "2026-12-17",
-      "outlet": "DNE Africa",
-      "logo": "africa.dailynewsegypt.com",
-      "color": "#7a1f1f",
-      "title": "Ethiopian drone strike killed 14 civilians in Tigray, HRW says",
-      "url": "https://africa.dailynewsegypt.com/rama-drone-strike-hrw/"
-    },
-    {
-      "date": "2026-12-17",
-      "outlet": "The Defense Post",
-      "logo": "thedefensepost.com",
-      "color": "#7a1f1f",
-      "title": "Human Rights Watch Says Apparent Ethiopian Drone Strike Killed 14 in Tigray",
-      "url": "https://thedefensepost.com/2026/12/17/apparent-ethiopian-drone-strike/"
     },
     {
       "date": "2026-12-16",

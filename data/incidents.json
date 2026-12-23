@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-19T01:30:00Z",
+  "updated": "2026-12-23T00:30:00Z",
   "items": [
+    {
+      "date": "2026-12-19",
+      "place": "Rama",
+      "at": [
+        14.417,
+        38.783
+      ],
+      "title": "Tigrayan forces claim ambush on army convoy near Rama",
+      "text": "Critical Threats, relaying conflict trackers, reported that TPLF forces ambushed an Ethiopian army convoy near Rama on 19 December. The Tigray Defense Forces claimed nine soldiers were killed and ten wounded. The claim was not independently confirmed.",
+      "source": "Critical Threats",
+      "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026"
+    },
     {
       "date": "2026-12-11",
       "place": "Mersa",
@@ -158,18 +170,6 @@
       "url": "https://www.aa.com.tr/en/africa/tigray-rebels-claim-500-ethiopian-soldiers-killed-800-wounded-in-renewed-fighting/4108630"
     },
     {
-      "date": "2026-10-29",
-      "place": "Hayk (Jari 2 displacement camp)",
-      "at": [
-        11.313,
-        39.679
-      ],
-      "title": "Drone strike reported on displacement camp near Hayk in Amhara",
-      "text": "Anadolu, citing Addis Standard, a witness and the monitor Frontlines Ethiopia, reported at least 16 civilians killed and 22 injured. Borkena reported family members putting the toll at 24. The army had not commented. Figures were not independently verified.",
-      "source": "Anadolu Agency",
-      "url": "https://www.aa.com.tr/en/africa/at-least-16-civilians-killed-in-drone-attack-on-displacement-camp-in-ethiopia/4106073"
-    },
-    {
       "date": "2026-10-30",
       "place": "Rama",
       "at": [
@@ -180,6 +180,18 @@
       "text": "News Central TV, citing hospital sources, reported that a strike on Friday morning hit a crowd gathering sorghum from a truck bombed the evening before, killing at least 11. The Ethiopian army did not respond to requests for comment. The figures were not independently verified.",
       "source": "News Central TV",
       "url": "https://newscentraltv.com/drone-strike-kills-11-in-northern-tigray/"
+    },
+    {
+      "date": "2026-10-29",
+      "place": "Hayk (Jari 2 displacement camp)",
+      "at": [
+        11.313,
+        39.679
+      ],
+      "title": "Drone strike reported on displacement camp near Hayk in Amhara",
+      "text": "Anadolu, citing Addis Standard, a witness and the monitor Frontlines Ethiopia, reported at least 16 civilians killed and 22 injured. Borkena reported family members putting the toll at 24. The army had not commented. Figures were not independently verified.",
+      "source": "Anadolu Agency",
+      "url": "https://www.aa.com.tr/en/africa/at-least-16-civilians-killed-in-drone-attack-on-displacement-camp-in-ethiopia/4106073"
     },
     {
       "date": "2026-10-29",
@@ -266,18 +278,6 @@
       "url": "https://www.aljazeera.com/news/2026/10/15/ethiopian-forces-expand-control-in-tigray-as-militia-claims-eritrean-losses"
     },
     {
-      "date": "2026-10-12",
-      "place": "Adwa",
-      "at": [
-        14.165,
-        38.896
-      ],
-      "title": "Hospital in Adwa reported looted",
-      "text": "UN spokespeople said a hospital in Adwa was looted on Monday, and that looting of other public buildings was also reported in Tigray.",
-      "source": "United Nations",
-      "url": "https://press.un.org/en/2026/db261013.doc.htm"
-    },
-    {
       "date": "2026-10-13",
       "place": "Zalambessa",
       "at": [
@@ -288,6 +288,18 @@
       "text": "People in touch with residents told Reuters that Ethiopian government troops advanced into Zalambessa, which Tigrayan rebels had held. A pro-government militia spokesperson did not confirm army control. Eritrea denies sending troops into the area.",
       "source": "Reuters (via TimesLive)",
       "url": "https://www.timeslive.co.za/news/africa/2026-10-13-ethiopian-troops-enter-town-on-border-with-eritrea-stoking-war-fears/"
+    },
+    {
+      "date": "2026-10-12",
+      "place": "Adwa",
+      "at": [
+        14.165,
+        38.896
+      ],
+      "title": "Hospital in Adwa reported looted",
+      "text": "UN spokespeople said a hospital in Adwa was looted on Monday, and that looting of other public buildings was also reported in Tigray.",
+      "source": "United Nations",
+      "url": "https://press.un.org/en/2026/db261013.doc.htm"
     },
     {
       "date": "2026-10-11",
