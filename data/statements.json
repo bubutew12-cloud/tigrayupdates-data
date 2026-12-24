@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T19:30:00Z",
+  "updated": "2026-12-24T18:30:00Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "cat": "fed",
+      "issuer": "Prime Minister's Office of Ethiopia",
+      "role": "Prime Minister Abiy Ahmed",
+      "logo": "",
+      "initials": "PM",
+      "title": "Abiy says Ethiopian territory will not be used to attack Sudan",
+      "quote": "will not allow its territory to be used to launch attacks against Sudan",
+      "points": [
+        "Said Ethiopia will not allow its territory to be used to launch attacks against Sudan, and that Rapid Support Forces members along the border were told to stay out of Ethiopia.",
+        "Backed Sudan's sovereignty and said wars cannot provide lasting solutions.",
+        "Offered to facilitate and host an inclusive dialogue among Sudanese parties, as reported by Capital Ethiopia."
+      ],
+      "url": "https://capitalethiopia.com/2026/12/24/ethiopia-bars-cross-border-attacks-on-sudan-calls-for-inclusive-dialogue/"
+    },
     {
       "date": "2026-12-21",
       "cat": "tigray",
