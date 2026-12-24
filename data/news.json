@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T18:30:00Z",
+  "updated": "2026-12-24T20:30:00Z",
   "items": [
+    {
+      "date": "2026-12-24",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Ethiopia's Abiy warns Sudan's paramilitary RSF to stay away from border",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border"
+    },
     {
       "date": "2026-12-24",
       "outlet": "Capital Ethiopia",
