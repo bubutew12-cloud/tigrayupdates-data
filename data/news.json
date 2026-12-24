@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-24T01:30:00Z",
+  "updated": "2026-12-24T10:25:00Z",
   "items": [
+    {
+      "date": "2026-12-23",
+      "outlet": "Ethiopia Insight",
+      "logo": "ethiopia-insight.com",
+      "color": "#7a3b00",
+      "title": "Tigray Should Not Be a Strategic Instrument in Eritrea’s Quarrel With Ethiopia",
+      "url": "https://www.ethiopia-insight.com/2026/12/23/tigray-should-not-be-a-strategic-instrument-in-eritreas-quarrel-with-ethiopia/",
+      "kind": "Opinion"
+    },
+    {
+      "date": "2026-12-23",
+      "outlet": "Foreign Policy",
+      "logo": "foreignpolicy.com",
+      "color": "#1b1b1b",
+      "title": "Africa Brief: 2026 Year in Review",
+      "url": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/"
+    },
     {
       "date": "2026-12-22",
       "outlet": "Critical Threats",
