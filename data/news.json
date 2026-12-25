@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T15:30:00Z",
+  "updated": "2026-12-25T17:30:00Z",
   "items": [
+    {
+      "date": "2026-12-25",
+      "outlet": "Middle East Eye",
+      "logo": "middleeasteye.net",
+      "color": "#8a1c1c",
+      "title": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil",
+      "url": "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "The Defense Post",
+      "logo": "thedefensepost.com",
+      "color": "#7a1f1f",
+      "title": "Ethiopia Tells Sudan’s RSF Fighters to Stay Clear of Its Border",
+      "url": "https://thedefensepost.com/2026/12/25/ethiopia-tells-sudans-rsf-fighters-to-stay-clear-of-its-border/"
+    },
     {
       "date": "2026-12-25",
       "outlet": "Al Jazeera",
