@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T07:30:00Z",
+  "updated": "2026-12-25T15:30:00Z",
   "items": [
+    {
+      "date": "2026-12-25",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
     {
       "date": "2026-12-24",
       "outlet": "Al Jazeera",

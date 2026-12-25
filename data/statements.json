@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-24T18:30:00Z",
+  "updated": "2026-12-25T15:30:00Z",
   "items": [
+    {
+      "date": "2026-12-25",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Foreign ministry and Gadarif state governor",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan says RSF fighters attacked from Ethiopia and blames Addis Ababa",
+      "points": [
+        "Said its army fought Rapid Support Forces fighters who crossed from Ethiopia and attacked positions near Gallabat in Gadarif state, and that the attackers withdrew.",
+        "Held Ethiopia responsible and called on the African Union, Arab League and IGAD to act. Ethiopia denies backing the RSF.",
+        "The Gadarif governor reported drone attacks on several locations and warned Ethiopia would pay a heavy price. These claims are as reported by Al Jazeera and are unverified."
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
     {
       "date": "2026-12-24",
       "cat": "fed",
