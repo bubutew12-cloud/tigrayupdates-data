@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:30:00Z",
+  "updated": "2026-12-25T19:20:00Z",
   "items": [
     {
       "date": "2026-12-25",
@@ -24,6 +24,14 @@
       "color": "#a86400",
       "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+      "date": "2026-12-24",
+      "outlet": "Radio Tamazuj",
+      "logo": "radiotamazuj.org",
+      "color": "#1f4e79",
+      "title": "Ethiopia tells Sudan's RSF to leave border area",
+      "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-tells-sudans-rsf-to-leave-border-area"
     },
     {
       "date": "2026-12-24",
