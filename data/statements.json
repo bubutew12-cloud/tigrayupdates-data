@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-25T15:30:00Z",
+  "updated": "2026-12-26T11:30:00Z",
   "items": [
+    {
+      "date": "2026-12-26",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Foreign Minister Mohieddin Salem",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan calls attacks from Ethiopia a ‘declaration of war’",
+      "quote": "declaration of war",
+      "points": [
+        "Said Ethiopia's \"brutal aggression against Sudanese territory\" was a declaration of war, speaking to the state news agency SUNA.",
+        "Said the Sudanese army completely repelled recent attacks from Ethiopia and called for immediate international intervention to prevent escalation.",
+        "Ethiopia denies that the RSF attacked from its territory. These claims are as reported by Al Jazeera."
+      ],
+      "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "date": "2026-12-26",
+      "cat": "fed",
+      "issuer": "Ministry of Foreign Affairs of Ethiopia",
+      "role": "Ministry statement",
+      "logo": "",
+      "initials": "ET",
+      "title": "Ethiopia rejects blame for RSF attacks and calls for ceasefire",
+      "quote": "categorically rejects attempts to attribute the RSF's actions to the Ethiopian state",
+      "points": [
+        "Said it is concerned by the fighting on the border and called for an immediate ceasefire, as reported by Al Jazeera.",
+        "Rejected Sudan's claim that Ethiopia is responsible for RSF actions.",
+        "Urged the Sudanese army to end its support for armed groups operating against Ethiopia."
+      ],
+      "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
     {
       "date": "2026-12-25",
       "cat": "foreign",
