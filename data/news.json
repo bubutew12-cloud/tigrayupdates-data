@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-27T16:30:00Z",
+  "updated": "2026-12-27T23:30:00Z",
   "items": [
     {
-      "date": "2026-12-26",
-      "outlet": "The Reporter Ethiopia",
-      "logo": "thereporterethiopia.com",
-      "color": "#7a3b00",
-      "title": "Tigray Businesses Seek Four-Tiered Rescue Package over ETB86B War-Related Debt",
-      "url": "https://thereporterethiopia.com/54293"
+      "date": "2026-12-27",
+      "outlet": "Middle East Eye",
+      "logo": "middleeasteye.net",
+      "color": "#8a1c1c",
+      "title": "Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat",
+      "url": "https://middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat"
+    },
+    {
+      "date": "2026-12-27",
+      "outlet": "Sunday World",
+      "logo": "sundayworld.co.za",
+      "color": "#8a1c1c",
+      "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
+      "url": "https://sundayworld.co.za/news/ethiopia-calls-sudan-border-conflict-alarming-denies-supporting-rsf/"
     },
     {
       "date": "2026-12-27",
@@ -24,6 +32,14 @@
       "color": "#a86400",
       "title": "Could Sudan's eastern front trigger a wider regional conflict?",
       "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "outlet": "The Reporter Ethiopia",
+      "logo": "thereporterethiopia.com",
+      "color": "#7a3b00",
+      "title": "Tigray Businesses Seek Four-Tiered Rescue Package over ETB86B War-Related Debt",
+      "url": "https://thereporterethiopia.com/54293"
     },
     {
       "date": "2026-12-26",
