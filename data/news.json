@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T15:30:00Z",
+  "updated": "2026-12-27T16:30:00Z",
   "items": [
     {
       "date": "2026-12-26",
@@ -48,6 +48,14 @@
       "color": "#7a1f1f",
       "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
       "url": "https://www.newarab.com/news/ethiopia-rejects-sudans-accusations-supporting-rsf-attacks"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "Al-Monitor (Reuters)",
+      "logo": "al-monitor.com",
+      "color": "#1a4d7a",
+      "title": "Sudan's military and rival RSF battle near Ethiopian border",
+      "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
     },
     {
       "date": "2026-12-25",
