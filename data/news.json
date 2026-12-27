@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:30:00Z",
+  "updated": "2026-12-27T07:25:00Z",
   "items": [
     {
       "date": "2026-12-27",
@@ -24,6 +24,22 @@
       "color": "#a86400",
       "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
       "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "Arab News",
+      "logo": "arabnews.com",
+      "color": "#0b4a2e",
+      "title": "Sudan repels RSF cross-border attack from Ethiopia, military says",
+      "url": "https://www.arabnews.com/middle-east/sudans-military-says-rsf-crossed-border-from-ethiopia-and-fighting-continues-3017734"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "The Express Tribune",
+      "logo": "tribune.com.pk",
+      "color": "#8a1c1c",
+      "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+      "url": "https://tribune.com.pk/story/2647393/1"
     },
     {
       "date": "2026-12-25",
