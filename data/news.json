@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-26T14:30:00Z",
+  "updated": "2026-12-27T00:25:00Z",
   "items": [
+    {
+      "date": "2026-12-26",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
+    },
     {
       "date": "2026-12-26",
       "outlet": "Al Jazeera",
