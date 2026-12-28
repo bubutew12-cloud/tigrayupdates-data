@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T09:30:00Z",
+  "updated": "2026-12-28T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-28",
+      "outlet": "Africanews",
+      "logo": "africanews.com",
+      "color": "#1a4a8a",
+      "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
+      "url": "https://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/"
+    },
+    {
+      "date": "2026-12-28",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate"
+    },
     {
       "date": "2026-12-28",
       "outlet": "Africanews",

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T16:30:00Z",
+  "updated": "2026-12-28T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-27",
+      "cat": "intl",
+      "issuer": "African Union Commission",
+      "role": "Chairperson Mahmoud Ali Youssouf",
+      "logo": "au.int",
+      "initials": "AU",
+      "title": "AU voices grave concern over Ethiopia-Sudan border hostilities",
+      "quote": "grave concern over the recent hostilities along the Ethiopia–Sudan border",
+      "points": [
+        "Said the AU is ready to use its conflict prevention and resolution mechanisms to help both countries de-escalate.",
+        "Statement came as Sudan recalled its ambassador to Ethiopia; Sudan accuses Addis Ababa of backing the RSF, which Ethiopia denies.",
+        "Africanews reported the UN Security Council was set to meet on Monday at Sudan's request."
+      ],
+      "url": "https://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/"
+    },
     {
       "date": "2026-12-26",
       "cat": "foreign",
