@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:30:00Z",
+  "updated": "2026-12-28T09:30:00Z",
   "items": [
     {
       "date": "2026-12-28",
@@ -136,6 +136,14 @@
       "color": "#a86400",
       "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "Anadolu Agency",
+      "logo": "aa.com.tr",
+      "color": "#7a1f1f",
+      "title": "EXPLAINER - What is happening along the Sudan-Ethiopia border?",
+      "url": "https://aa.com.tr/en/features/explainer-what-is-happening-along-the-sudan-ethiopia-border/4171364"
     },
     {
       "date": "2026-12-24",
