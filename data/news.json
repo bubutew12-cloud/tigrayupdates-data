@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T16:30:00Z",
+  "updated": "2026-12-29T20:30:00Z",
   "items": [
+    {
+      "date": "2026-12-29",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf"
+    },
+    {
+      "date": "2026-12-29",
+      "outlet": "Garowe Online",
+      "logo": "garoweonline.com",
+      "color": "#1f4e79",
+      "title": "Sudan Protests Closed UN Security Council Meeting on Ethiopia",
+      "url": "https://www.garoweonline.com/en/world/africa/sudan-protests-closed-un-security-council-meeting-on-ethiopia"
+    },
     {
       "date": "2026-12-29",
       "outlet": "Africanews",
