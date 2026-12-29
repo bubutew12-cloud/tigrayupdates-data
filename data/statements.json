@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-29T14:30:00Z",
+  "updated": "2026-12-29T21:30:00Z",
   "items": [
+    {
+      "date": "2026-12-28",
+      "cat": "fed",
+      "issuer": "Ethiopian Federal Government",
+      "role": "Ambassador Anteneh Senbeta, Permanent Representative to the UN",
+      "logo": "fanamc.com",
+      "initials": "ET",
+      "title": "Ethiopia tells UN Security Council it rejects Sudan's claims and urges dialogue",
+      "points": [
+        "Said at a closed UN Security Council meeting on 28 December, requested by Sudan, that Ethiopia rejects Khartoum's allegations that attacks on Sudan came from Ethiopian territory.",
+        "Urged the Sudanese army and the Rapid Support Forces to accept Prime Minister Abiy Ahmed's offer to facilitate dialogue.",
+        "Said the Sudan conflict needs a political solution led by Sudanese, respecting Sudan's sovereignty and territorial integrity. Sudan's army says the RSF attacked from Ethiopia; this is unverified."
+      ],
+      "url": "https://www.fanamc.com/english/ethiopia-restates-principled-position-on-sudan-calls-on-warring-parties-to-embrace-pm-abiys-dialogue-initiative/"
+    },
     {
       "date": "2026-12-28",
       "cat": "foreign",
