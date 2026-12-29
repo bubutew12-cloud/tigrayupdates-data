@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-28T14:30:00Z",
+  "updated": "2026-12-29T07:30:00Z",
   "items": [
+    {
+      "date": "2026-12-27",
+      "cat": "intl",
+      "issuer": "European Union (EEAS)",
+      "role": "Spokesperson for Foreign Affairs and Security Policy",
+      "logo": "eeas.europa.eu",
+      "initials": "EU",
+      "title": "EU urges restraint as Sudan-Ethiopia border fighting risks wider instability",
+      "quote": "risks further destabilising the region",
+      "points": [
+        "Said fighting between the Rapid Support Forces and the Sudanese Armed Forces along the Sudan-Ethiopia border could worsen harm to civilians.",
+        "Said Ethiopia's pledge that its territory will not be used to attack Sudan must be upheld, and called for an end to cross-border support for armed groups.",
+        "Urged maximum restraint, restated support for the sovereignty and territorial integrity of Sudan and Ethiopia, and offered to help facilitate de-escalation."
+      ],
+      "url": "https://www.eeas.europa.eu/node/470853_en"
+    },
     {
       "date": "2026-12-27",
       "cat": "intl",
