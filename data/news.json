@@ -1,6 +1,23 @@
 {
-  "updated": "2026-12-29T12:30:00Z",
+  "updated": "2026-12-29T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-29",
+      "outlet": "The Defense Post",
+      "logo": "thedefensepost.com",
+      "color": "#7a1f1f",
+      "title": "Why Al-Fashaga Matters to Sudan and Ethiopia",
+      "url": "https://thedefensepost.com/2026/12/28/why-al-fashaga-matters-to-sudan-and-ethiopia",
+      "kind": "Analysis"
+    },
+    {
+      "date": "2026-12-28",
+      "outlet": "RFI (via allAfrica)",
+      "logo": "allafrica.com",
+      "color": "#1f4e79",
+      "title": "Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+      "url": "https://allafrica.com/stories/202612280219.html"
+    },
     {
       "date": "2026-12-28",
       "outlet": "Arab News",

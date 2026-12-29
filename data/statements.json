@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T10:30:00Z",
+  "updated": "2026-12-29T14:30:00Z",
   "items": [
+    {
+      "date": "2026-12-28",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Security and Defense Council, chaired by Abdel Fattah al-Burhan",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan declares Ethiopia an aggressor state and seeks UN Security Council meeting",
+      "quote": "declared Ethiopia an aggressor state against Sudan",
+      "points": [
+        "Said it had sufficient evidence of Ethiopian aggression and would take all necessary measures to protect its territory.",
+        "Accused Ethiopia of giving military and logistical support to the RSF, which Ethiopia denies.",
+        "Sudan's UN envoy said the Security Council agreed to an emergency meeting on the attacks."
+      ],
+      "url": "https://allafrica.com/stories/202612280219.html"
+    },
     {
       "date": "2026-12-28",
       "cat": "intl",
