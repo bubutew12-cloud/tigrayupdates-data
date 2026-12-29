@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-29T07:30:00Z",
+  "updated": "2026-12-29T10:30:00Z",
   "items": [
+    {
+      "date": "2026-12-28",
+      "cat": "intl",
+      "issuer": "United Nations Secretary-General",
+      "role": "Spokesperson Stéphane Dujarric, for Secretary-General António Guterres",
+      "logo": "un.org",
+      "initials": "UN",
+      "title": "UN chief urges end to cross-border attacks from Ethiopia into Sudan",
+      "quote": "grave concern over reports of cross-border ground offensives and drone strikes by the Rapid Support Forces (RSF)",
+      "points": [
+        "Said Guterres called for an immediate cessation of hostilities and cross-border attacks, and warned that further regionalization of Sudan's conflict would have devastating consequences for civilians.",
+        "Urged Ethiopia and Sudan to hold direct talks on their security concerns and offered to work with the African Union and regional partners.",
+        "Called on outside actors to stop military and financial support to the warring sides. Sudan accuses Ethiopia of letting the RSF attack from its territory; Ethiopia denies this."
+      ],
+      "url": "https://www.arabnews.com/middle-east/uns-guterres-says-cross-border-attacks-in-sudan-must-stop-3018073"
+    },
     {
       "date": "2026-12-27",
       "cat": "intl",
