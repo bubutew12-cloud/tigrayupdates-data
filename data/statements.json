@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T08:30:00Z",
+  "updated": "2026-12-30T13:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "cat": "fed",
+      "issuer": "Ethiopian Ministry of Foreign Affairs",
+      "role": "Ministry statement",
+      "logo": "",
+      "initials": "ET",
+      "title": "Ethiopia rejects Arab League resolution on Sudan and denies attacking Sudan",
+      "quote": "Ethiopia has not attacked Sudan",
+      "points": [
+        "Said, as reported by The Rio Times, that the Arab League Council's 29 December resolution is \"unsupported by facts\" and lacks objectivity.",
+        "Said the Sudanese army's threats or use of force against Ethiopia are illegal and must end.",
+        "The Arab League resolution condemned alleged Ethiopian attacks on Sudan. Sudan and Egypt accuse Ethiopia of letting the RSF use its territory; Ethiopia denies this."
+      ],
+      "url": "https://riotimesonline.com/ethiopia-rejects-arab-league-sudan-resolution"
+    },
     {
       "date": "2026-12-30",
       "cat": "fed",
