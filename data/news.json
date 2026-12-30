@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-30T01:30:00Z",
+  "updated": "2026-12-30T04:25:00Z",
   "items": [
+    {
+      "date": "2026-12-29",
+      "outlet": "The Defense Post",
+      "logo": "thedefensepost.com",
+      "color": "#7a1f1f",
+      "title": "Thousands Flee Fighting in Sudan's Gallabat Near Ethiopia Border",
+      "url": "https://thedefensepost.com/2026/12/29/sudan-gallabat-thousands-flee/"
+    },
+    {
+      "date": "2026-12-29",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
     {
       "date": "2026-12-29",
       "outlet": "Garowe Online",
@@ -57,22 +73,6 @@
       "color": "#0b4a2e",
       "title": "UN's Guterres says cross-border attacks in Sudan must stop",
       "url": "https://www.arabnews.com/middle-east/uns-guterres-says-cross-border-attacks-in-sudan-must-stop-3018073"
-    },
-    {
-      "date": "2026-12-26",
-      "outlet": "Arise News",
-      "logo": "arise.tv",
-      "color": "#8a1c1c",
-      "title": "Ethiopia Describes Sudan Border Clashes As Alarming, Denies Attacks Originated From Its Territory",
-      "url": "https://www.arise.tv/ethiopia-describes-sudan-border-clashes-as-alarming-denies-attacks-originated-from-its-territory/"
-    },
-    {
-      "date": "2026-12-26",
-      "outlet": "Dawan Africa",
-      "logo": "dawan.africa",
-      "color": "#1f4e5f",
-      "title": "Ethiopia Denies Links to RSF Attacks in Eastern Sudan",
-      "url": "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
     },
     {
       "date": "2026-12-28",
@@ -145,6 +145,22 @@
       "color": "#a86400",
       "title": "Could Sudan's eastern front trigger a wider regional conflict?",
       "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict"
+    },
+    {
+      "date": "2026-12-26",
+      "outlet": "Arise News",
+      "logo": "arise.tv",
+      "color": "#8a1c1c",
+      "title": "Ethiopia Describes Sudan Border Clashes As Alarming, Denies Attacks Originated From Its Territory",
+      "url": "https://www.arise.tv/ethiopia-describes-sudan-border-clashes-as-alarming-denies-attacks-originated-from-its-territory/"
+    },
+    {
+      "date": "2026-12-26",
+      "outlet": "Dawan Africa",
+      "logo": "dawan.africa",
+      "color": "#1f4e5f",
+      "title": "Ethiopia Denies Links to RSF Attacks in Eastern Sudan",
+      "url": "https://www.dawan.africa/news/ethiopia-denies-links-to-rsf-attacks-in-eastern-sudan"
     },
     {
       "date": "2026-12-26",
