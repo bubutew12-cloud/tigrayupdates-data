@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-30T08:30:00Z",
+  "updated": "2026-12-30T15:25:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "outlet": "Arab News",
+      "logo": "arabnews.com",
+      "color": "#0b4a2e",
+      "title": "Ethiopia rejects Arab League resolution as Sudan border tensions mount",
+      "url": "https://arabnews.com/middle-east/ethiopia-rejects-arab-league-resolution-as-sudan-border-tensions-mount-3018263"
+    },
     {
       "date": "2026-12-30",
       "outlet": "Fana Media Corporation",
@@ -209,6 +217,14 @@
       "color": "#7a1f1f",
       "title": "Ethiopia rejects Sudan's accusations of supporting RSF attacks",
       "url": "https://www.newarab.com/news/ethiopia-rejects-sudans-accusations-supporting-rsf-attacks"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "Ethiopia Observer",
+      "logo": "ethiopiaobserver.com",
+      "color": "#1f4e79",
+      "title": "Sudan fighting prompts halt in activity in Metema",
+      "url": "https://www.ethiopiaobserver.com/2026/12/25/sudan-fighting-prompts-halt-in-activity-in-metema/"
     },
     {
       "date": "2026-12-25",
