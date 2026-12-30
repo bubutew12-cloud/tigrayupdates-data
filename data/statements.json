@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30T01:30:00Z",
+  "updated": "2026-12-30T08:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "cat": "fed",
+      "issuer": "Ethiopian Ministry of Foreign Affairs",
+      "role": "Foreign Minister Gedion Timothewos",
+      "logo": "",
+      "initials": "ET",
+      "title": "Ethiopia's foreign minister accuses Sudan's army of backing TPLF-linked forces",
+      "points": [
+        "Said in an opinion piece, as reported by Fana, that Sudan's army works with two TPLF-affiliated divisions near Ethiopia's western border.",
+        "Said the TPLF attempted attacks around Humera in July and August 2026 with Sudanese backing, and that a later offensive came from Sudan with Eritrean collaboration. These claims are unverified.",
+        "Warned that Sudan's war could widen into a regional conflict and urged the army to end support for armed groups. Sudan and the TPLF have denied collusion."
+      ],
+      "url": "https://www.fanamc.com/english/sudanese-army-creating-security-threat-to-ethiopia-through-ties-with-tplf-other-armed-groups-fm-gedion/"
+    },
     {
       "date": "2026-12-29",
       "cat": "fed",
