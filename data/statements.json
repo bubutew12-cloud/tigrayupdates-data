@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:30:00Z",
+  "updated": "2026-12-30T16:30:00Z",
   "items": [
     {
       "date": "2026-12-30",
@@ -175,6 +175,22 @@
       "url": "https://aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
     },
     {
+      "date": "2026-12-26",
+      "cat": "tigray",
+      "issuer": "TPLF",
+      "role": "Party statement reported by Dawan Africa",
+      "logo": "",
+      "initials": "TP",
+      "title": "TPLF asks WFP to restore food aid to Tigrayan refugees in Sudan",
+      "quote": "could expose refugees to starvation and force them to return to unsafe areas",
+      "points": [
+        "Called on the World Food Programme to resume food assistance to Tigrayan refugees in Sudan after reports it had been suspended.",
+        "Asked why aid to the refugees was halted while WFP operations continued elsewhere in Sudan.",
+        "Warned that the cut could leave refugees facing starvation and urged the UN and donors to keep aid flowing."
+      ],
+      "url": "https://www.dawan.africa/news/tplf-urges-wfp-to-restore-food-aid-to-tigrayan-refugees"
+    },
+    {
       "date": "2026-12-25",
       "cat": "foreign",
       "issuer": "Government of Sudan",
@@ -287,6 +303,22 @@
       "url": "https://borkena.com/ethiopia-u-s-ambassador-ervin-j-massinga-concludes-multi-day-visit-to-tigray/"
     },
     {
+      "date": "2026-12-17",
+      "cat": "rights",
+      "issuer": "Human Rights Watch",
+      "role": "Belkis Wille, Associate Crisis and Conflict Director",
+      "logo": "hrw.org",
+      "initials": "HRW",
+      "title": "HRW says apparent government drone strike on grain truck in Rama killed 14 civilians",
+      "quote": "warrant a thorough and impartial investigation",
+      "points": [
+        "Said an apparent Ethiopian government drone strike on 30 October hit people recovering grain from a truck in Rama, northern Tigray, killing 14 civilians and wounding at least 18. The figures come from HRW's research and are not independently verified.",
+        "Said an earlier drone strike on the same truck the night before caused no injuries, and that the attack should be investigated as a possible war crime.",
+        "Said it asked Ethiopia's Ministry of Defense for information on 14 December and received no response."
+      ],
+      "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+    },
+    {
       "date": "2026-12-16",
       "cat": "fed",
       "issuer": "Ethiopian National Intelligence and Security Service",
@@ -333,22 +365,6 @@
         "Said the National Dialogue was not held in Tigray and cited the Pretoria Agreement's provision for political dialogue."
       ],
       "url": "https://allafrica.com/stories/202612170584.html"
-    },
-    {
-      "date": "2026-12-17",
-      "cat": "rights",
-      "issuer": "Human Rights Watch",
-      "role": "Belkis Wille, Associate Crisis and Conflict Director",
-      "logo": "hrw.org",
-      "initials": "HRW",
-      "title": "HRW says apparent government drone strike on grain truck in Rama killed 14 civilians",
-      "quote": "warrant a thorough and impartial investigation",
-      "points": [
-        "Said an apparent Ethiopian government drone strike on 30 October hit people recovering grain from a truck in Rama, northern Tigray, killing 14 civilians and wounding at least 18. The figures come from HRW's research and are not independently verified.",
-        "Said an earlier drone strike on the same truck the night before caused no injuries, and that the attack should be investigated as a possible war crime.",
-        "Said it asked Ethiopia's Ministry of Defense for information on 14 December and received no response."
-      ],
-      "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
     },
     {
       "date": "2026-12-15",
@@ -663,6 +679,21 @@
       "url": "https://www.fanamc.com/english/pm-adviser-calls-on-tigray-youth-ensnared-by-illegal-tplfs-destructive-agenda-to-break-away-and-embrace-peace/"
     },
     {
+      "date": "2026-11-14",
+      "cat": "fed",
+      "issuer": "Ethiopian National Defense Force",
+      "role": "Field Marshal Berhanu Jula, army chief (as reported by Al Jazeera)",
+      "logo": "",
+      "initials": "ENDF",
+      "title": "Ethiopian army chief blames Eritrea and Egypt for attacks in Tigray",
+      "points": [
+        "Accused Eritrea of leading an offensive in Tigray in which the TPLF took part.",
+        "Accused Egypt of providing logistics and materiel for the offensive. Neither claim was independently verified in the report.",
+        "Said Ethiopian forces repelled the attacks and that TPLF leaders who retreated fled to Eritrea."
+      ],
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/ethiopia-blames-egypt-eritrea-for-tigray-attacks"
+    },
+    {
       "date": "2026-11-13",
       "cat": "rights",
       "issuer": "Refugees International",
@@ -679,19 +710,20 @@
       "url": "https://www.refugeesinternational.org/reports-briefs/tigray-humanitarian-snapshot/"
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-11-11",
       "cat": "fed",
-      "issuer": "Ethiopian National Defense Force",
-      "role": "Field Marshal Berhanu Jula, army chief (as reported by Al Jazeera)",
+      "issuer": "Ethiopian Federal Government",
+      "role": "Getachew Reda, adviser to the Prime Minister on Horn of Africa affairs",
       "logo": "",
-      "initials": "ENDF",
-      "title": "Ethiopian army chief blames Eritrea and Egypt for attacks in Tigray",
+      "initials": "ET",
+      "title": "Ethiopia tells UN envoy that Eritrea and Sudan back armed groups",
+      "quote": "talking, not shooting is the best game in town",
       "points": [
-        "Accused Eritrea of leading an offensive in Tigray in which the TPLF took part.",
-        "Accused Egypt of providing logistics and materiel for the offensive. Neither claim was independently verified in the report.",
-        "Said Ethiopian forces repelled the attacks and that TPLF leaders who retreated fled to Eritrea."
+        "Accused Eritrean President Isaias Afwerki and Sudanese army chief Abdel Fattah al-Burhan of arming and coordinating armed groups in Ethiopia, including through drone attacks. These claims are unverified.",
+        "Said he told the UN Special Envoy for the Horn of Africa that both governments should stop backing such groups. Eritrea and Sudan did not respond, according to Addis Standard.",
+        "Sudan has accused Ethiopia of letting the Rapid Support Forces use its territory for drone attacks. Ethiopia denies this."
       ],
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/14/ethiopia-blames-egypt-eritrea-for-tigray-attacks"
+      "url": "https://allafrica.com/stories/202611110604.html"
     },
     {
       "date": "2026-11-10",
@@ -724,22 +756,6 @@
         "Backed respect for each country's sovereignty and borders and supported UN and African Union efforts to reduce tensions."
       ],
       "url": "https://allafrica.com/stories/202611110605.html"
-    },
-    {
-      "date": "2026-11-11",
-      "cat": "fed",
-      "issuer": "Ethiopian Federal Government",
-      "role": "Getachew Reda, adviser to the Prime Minister on Horn of Africa affairs",
-      "logo": "",
-      "initials": "ET",
-      "title": "Ethiopia tells UN envoy that Eritrea and Sudan back armed groups",
-      "quote": "talking, not shooting is the best game in town",
-      "points": [
-        "Accused Eritrean President Isaias Afwerki and Sudanese army chief Abdel Fattah al-Burhan of arming and coordinating armed groups in Ethiopia, including through drone attacks. These claims are unverified.",
-        "Said he told the UN Special Envoy for the Horn of Africa that both governments should stop backing such groups. Eritrea and Sudan did not respond, according to Addis Standard.",
-        "Sudan has accused Ethiopia of letting the Rapid Support Forces use its territory for drone attacks. Ethiopia denies this."
-      ],
-      "url": "https://allafrica.com/stories/202611110604.html"
     },
     {
       "date": "2026-11-06",
@@ -805,22 +821,6 @@
       "url": "https://news.un.org/en/story/2026/11/1168720"
     },
     {
-      "date": "2026-10-31",
-      "cat": "intl",
-      "issuer": "United Nations Secretary-General",
-      "role": "Spokesperson for Secretary-General Antonio Guterres",
-      "logo": "un.org",
-      "initials": "UN",
-      "title": "UN chief condemns escalating drone attacks in Sudan",
-      "quote": "strongly condemns the escalating drone attacks in Sudan by the parties to the conflict",
-      "points": [
-        "Said Guterres was appalled by the impact of drone strikes in Sudan.",
-        "Condemned the attacks by all parties to the conflict in Sudan.",
-        "Statement was reported by Al Jazeera alongside Sudan's complaints to the UN and African Union that drones were launched from Ethiopian territory."
-      ],
-      "url": "https://www.aljazeera.com/news/2026/11/2/sudan-files-complaints-against-ethiopia-with-un-over-deadly-drone-spree"
-    },
-    {
       "date": "2026-11-01",
       "cat": "foreign",
       "issuer": "Government of Sudan",
@@ -835,6 +835,22 @@
         "Ethiopia denies the accusation and says the Sudanese army backs TPLF-linked rebels, which Khartoum rejects."
       ],
       "url": "https://www.newarab.com/news/sudan-accuses-ethiopia-over-drone-attacks-amid-fresh-strikes"
+    },
+    {
+      "date": "2026-10-31",
+      "cat": "intl",
+      "issuer": "United Nations Secretary-General",
+      "role": "Spokesperson for Secretary-General Antonio Guterres",
+      "logo": "un.org",
+      "initials": "UN",
+      "title": "UN chief condemns escalating drone attacks in Sudan",
+      "quote": "strongly condemns the escalating drone attacks in Sudan by the parties to the conflict",
+      "points": [
+        "Said Guterres was appalled by the impact of drone strikes in Sudan.",
+        "Condemned the attacks by all parties to the conflict in Sudan.",
+        "Statement was reported by Al Jazeera alongside Sudan's complaints to the UN and African Union that drones were launched from Ethiopian territory."
+      ],
+      "url": "https://www.aljazeera.com/news/2026/11/2/sudan-files-complaints-against-ethiopia-with-un-over-deadly-drone-spree"
     },
     {
       "date": "2026-10-29",
