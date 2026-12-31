@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T03:30:00Z",
+  "updated": "2026-12-31T05:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Sudan's FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+    },
     {
       "date": "2026-12-30",
       "outlet": "Associated Press",

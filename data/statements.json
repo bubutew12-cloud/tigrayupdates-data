@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T00:30:00Z",
+  "updated": "2026-12-31T05:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Foreign Minister Mohieddin Salem",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan's foreign minister says attack on Gallabat was planned from Ethiopia",
+      "quote": "we have complete documentation proving the marches originated in Ethiopia.",
+      "points": [
+        "Told Al Jazeera that Ethiopia let rebel forces use its territory to attack Sudan, and said the attack was a planned operation involving regional states.",
+        "Said Sudan's army had \"neutralised\" the group that attacked the border at Gallabat.",
+        "Criticised the UN Security Council for meeting in closed session. Ethiopia's foreign ministry rejects any involvement. These claims are unverified."
+      ],
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups"
+    },
     {
       "date": "2026-12-30",
       "cat": "foreign",
