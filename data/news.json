@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:30:00Z",
+  "updated": "2026-12-31T03:30:00Z",
   "items": [
     {
       "date": "2026-12-30",
@@ -233,6 +233,14 @@
       "color": "#1f4e5f",
       "title": "TPLF Urges WFP to Restore Food Aid to Tigrayan Refugees",
       "url": "https://www.dawan.africa/news/tplf-urges-wfp-to-restore-food-aid-to-tigrayan-refugees"
+    },
+    {
+      "date": "2026-12-25",
+      "outlet": "France 24",
+      "logo": "france24.com",
+      "color": "#0b6aa8",
+      "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
+      "url": "https://www.france24.com/en/live-news/20261225-three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia"
     },
     {
       "date": "2026-12-25",
