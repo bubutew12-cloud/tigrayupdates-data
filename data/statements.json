@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-30T16:30:00Z",
+  "updated": "2026-12-31T00:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "cat": "foreign",
+      "issuer": "UK Foreign Secretary",
+      "role": "Foreign Secretary Ed Miliband",
+      "logo": "gov.uk",
+      "initials": "UK",
+      "title": "UK says it is deeply concerned by RSF offensive from Ethiopian territory",
+      "quote": "deeply concerned by the ongoing RSF offensive into Sudan's Gedaref State from Ethiopian territory",
+      "points": [
+        "Said, as reported by AP, that the UK called for a halt to the offensive at a UN Security Council meeting.",
+        "Ethiopia's Foreign Ministry rejected the remarks and accused him of a \"lack of objectivity and fairness\".",
+        "Ethiopia denies letting the RSF use its territory."
+      ],
+      "url": "https://click2houston.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "fed",
+      "issuer": "Ethiopian Ministry of Foreign Affairs",
+      "role": "Foreign Minister Gedion Timothewos",
+      "logo": "",
+      "initials": "ET",
+      "title": "Ethiopia says Sudan's army shelled Metema and is trying to widen the war",
+      "quote": "The SAF seems determined to turn an intrastate conflict into a full-fledged interstate conflict.",
+      "points": [
+        "Said, as reported by AP, that Sudan's army shelled the border town of Metema on Sunday and killed scores of civilians. AP could not verify the casualty figures.",
+        "Accused Sudan's army of drone strikes on mining sites and camps near the border.",
+        "Said Ethiopia will not let either side use its territory as a launching pad or safe haven. Sudan's army says Ethiopia lets the RSF attack from its soil."
+      ],
+      "url": "https://click2houston.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting"
+    },
     {
       "date": "2026-12-30",
       "cat": "fed",
