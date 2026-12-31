@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T05:30:00Z",
+  "updated": "2026-12-31T08:30:00Z",
   "items": [
+    {
+      "date": "2026-12-30",
+      "outlet": "allAfrica (The Reporter)",
+      "logo": "allafrica.com",
+      "color": "#7a3b00",
+      "title": "Ethiopia: Narratives Versus Battlefields - How Regional Media Framing Complicates Ethiopia-Sudan Diplomacy",
+      "url": "https://allafrica.com/stories/202612300010.html",
+      "kind": "Opinion"
+    },
     {
       "date": "2026-12-30",
       "outlet": "Al Jazeera",
