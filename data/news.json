@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:30:00Z",
+  "updated": "2027-01-01T00:30:00Z",
   "items": [
     {
       "date": "2026-12-31",
@@ -73,6 +73,15 @@
       "color": "#1b5e20",
       "title": "Sudanese Army Creating Security Threat to Ethiopia Through Ties with TPLF, Other Armed Groups – FM Gedion",
       "url": "https://www.fanamc.com/english/sudanese-army-creating-security-threat-to-ethiopia-through-ties-with-tplf-other-armed-groups-fm-gedion/"
+    },
+    {
+      "date": "2026-12-29",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Sudan's army should choose dialogue over confrontation with Ethiopia",
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia",
+      "kind": "Opinion"
     },
     {
       "date": "2026-12-29",

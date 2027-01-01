@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:30:00Z",
+  "updated": "2027-01-01T00:30:00Z",
   "items": [
     {
       "date": "2026-12-30",
@@ -79,6 +79,22 @@
         "Warned that Sudan's war could widen into a regional conflict and urged the army to end support for armed groups. Sudan and the TPLF have denied collusion."
       ],
       "url": "https://www.fanamc.com/english/sudanese-army-creating-security-threat-to-ethiopia-through-ties-with-tplf-other-armed-groups-fm-gedion/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "fed",
+      "issuer": "Ethiopian Ministry of Foreign Affairs",
+      "role": "Foreign Minister Gedion Timothewos",
+      "logo": "",
+      "initials": "ET",
+      "title": "Ethiopia's foreign minister urges Sudan's army to choose dialogue",
+      "quote": "Ethiopia's preferred route remains de-escalation and dialogue.",
+      "points": [
+        "Wrote in an Al Jazeera opinion article that Sudan's army is pushing toward war with Ethiopia and backs Tigrayan forces and other groups hostile to Ethiopia.",
+        "Said Ethiopia has shown restraint, including a prime ministerial visit to Port Sudan and an offer to host talks between Sudan's army and the RSF.",
+        "Called on the international community to press Sudan's army to talk. Sudan's army denies these accusations."
+      ],
+      "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia"
     },
     {
       "date": "2026-12-29",
