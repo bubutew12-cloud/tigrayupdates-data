@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T10:30:00Z",
+  "updated": "2027-01-01T22:30:00Z",
   "items": [
+    {
+      "date": "2026-12-31",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Gen. Abdel Fattah al-Burhan, head of Sudan's military leadership",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan's Burhan says attacks on eastern border towns came from Ethiopia",
+      "quote": "launched from within Ethiopian territory",
+      "points": [
+        "Said, as reported by The New Arab, that attacks on Kurmuk, Qaysan and Gallabat were launched from Ethiopian territory and that Sudan has evidence.",
+        "Said Sudan has held back so far, has the right to respond, and urged Ethiopia to stop supporting the Rapid Support Forces.",
+        "Warned that war between the two countries would not serve either people. Ethiopia's foreign ministry has rejected the accusations and called for dialogue. The claims are unverified."
+      ],
+      "url": "https://www.newarab.com/news/sudans-burhan-says-evidence-attacks-ethiopia"
+    },
     {
       "date": "2026-12-30",
       "cat": "foreign",
