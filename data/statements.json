@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:30:00Z",
+  "updated": "2027-01-01T10:30:00Z",
   "items": [
     {
       "date": "2026-12-30",
@@ -111,6 +111,21 @@
         "Sudan has denied supporting the groups Ethiopia names and denies attacking Ethiopia."
       ],
       "url": "https://www.garoweonline.com/en/world/africa/ethiopian-embassy-accuses-tplf-of-operating-in-sudan-and-planning-advance-on-addis-ababa"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "foreign",
+      "issuer": "Egypt, Saudi Arabia, Qatar, Kuwait, Pakistan and Turkey",
+      "role": "Joint statement by six governments",
+      "logo": "",
+      "initials": "JS",
+      "title": "Six countries express concern over fighters crossing into Sudan from Ethiopia",
+      "points": [
+        "Said, as reported by AP, that they were concerned about RSF-allied fighters crossing into Sudan from Ethiopia.",
+        "Urged countries not to let their territory be used for attacks on neighbouring states.",
+        "Ethiopia denies letting the RSF use its territory."
+      ],
+      "url": "https://www.dailyadvance.com/news/world/fears-of-a-wider-war-grow-as-fighting-escalates-along-the-sudan-ethiopia-border/article_69edd63c-d2c4-511e-84dd-7d72ba0319e2.html"
     },
     {
       "date": "2026-12-28",
