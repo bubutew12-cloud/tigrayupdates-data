@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-28T20:25:00Z",
+  "updated": "2027-01-01T17:25:00Z",
   "items": [
+    {
+      "date": "2026-12-27",
+      "place": "Metema",
+      "at": [
+        12.967,
+        36.2
+      ],
+      "title": "Ethiopia says Sudanese army shelling killed civilians in Metema",
+      "text": "Ethiopia's foreign ministry said Sudan's army shelled the border town of Metema on 27 December, killing scores of civilians, and gave no exact toll. Sudan rejected the accusation as baseless. The figures are unverified.",
+      "source": "Garowe Online",
+      "url": "https://garoweonline.com/en/world/africa/ethiopia-says-sudanese-shelling-killed-scores-of-civilians-in-metema"
+    },
     {
       "date": "2026-12-25",
       "place": "Gallabat",
