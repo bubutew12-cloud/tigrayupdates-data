@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T18:30:00Z",
+  "updated": "2027-01-01T20:25:00Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "outlet": "Africanews",
+      "logo": "africanews.com",
+      "color": "#1a4a8a",
+      "title": "Ethiopians flee border town after deadly bombardments amid Sudan conflict",
+      "url": "https://africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict"
+    },
     {
       "date": "2027-01-01",
       "outlet": "Al Jazeera",
