@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-02T00:25:00Z",
+  "updated": "2027-01-02T03:20:00Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Ethiopia's PM accuses unnamed 'external parties' of exploiting Sudan war",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
+    },
     {
       "date": "2027-01-01",
       "outlet": "Arab News",

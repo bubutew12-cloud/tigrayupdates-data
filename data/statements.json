@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T00:25:00Z",
+  "updated": "2027-01-02T03:20:00Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "cat": "fed",
+      "issuer": "Ethiopian Prime Minister's Office",
+      "role": "Prime Minister Abiy Ahmed, in a five-page statement on relations with the Arab world",
+      "logo": "",
+      "initials": "PM",
+      "title": "Abiy accuses unnamed 'external parties' and Egypt of exploiting Sudan war",
+      "quote": "Ethiopia has never been an enemy of the Sudanese people, nor will it ever be.",
+      "points": [
+        "Accused unnamed \"external parties\" of using Sudan's civil war to settle scores with Ethiopia, and said Sudan was allowing this.",
+        "Accused Egypt of seeking hegemony and using regional institutions, including the Arab League, against Ethiopia. Egypt's response was not given in the report.",
+        "Said a war between Ethiopia and Sudan would have no winner."
+      ],
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war"
+    },
     {
       "date": "2027-01-01",
       "cat": "foreign",
