@@ -1,6 +1,21 @@
 {
-  "updated": "2027-01-01T22:30:00Z",
+  "updated": "2027-01-02T00:25:00Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "cat": "foreign",
+      "issuer": "Government of Sudan",
+      "role": "Foreign Minister Mohieldin Salim Ahmed (opinion article)",
+      "logo": "",
+      "initials": "SD",
+      "title": "Sudan's foreign minister accuses Ethiopia of backing the RSF in Al Jazeera article",
+      "points": [
+        "Wrote in an Al Jazeera opinion article that Ethiopia hosts RSF training camps, that drones were launched from Ethiopian territory and that ground attacks crossed the border. These claims are unverified.",
+        "Said Ethiopia's denials are unconvincing and accused Addis Ababa of seeking regional dominance with an outside power.",
+        "Ethiopia's foreign ministry has rejected such accusations and accused Sudan's army of shelling Metema."
+      ],
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony"
+    },
     {
       "date": "2026-12-31",
       "cat": "foreign",

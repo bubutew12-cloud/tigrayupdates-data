@@ -1,6 +1,23 @@
 {
-  "updated": "2027-01-01T22:30:00Z",
+  "updated": "2027-01-02T00:25:00Z",
   "items": [
+    {
+      "date": "2027-01-01",
+      "outlet": "Arab News",
+      "logo": "arabnews.com",
+      "color": "#0b4a2e",
+      "title": "Ethiopians flee border town after Sudan bombardments: residents",
+      "url": "https://www.arabnews.com/world/ethiopians-flee-border-town-after-sudan-bombardments-residents-3018502"
+    },
+    {
+      "date": "2027-01-01",
+      "outlet": "Al Jazeera",
+      "logo": "aljazeera.com",
+      "color": "#a86400",
+      "title": "Ethiopia's elusive quest for regional hegemony",
+      "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony",
+      "kind": "Opinion"
+    },
     {
       "date": "2027-01-01",
       "outlet": "The New Arab",
